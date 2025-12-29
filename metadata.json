@@ -1,0 +1,8 @@
+{
+  "name": "SportCenter Live",
+  "description": "A comprehensive real-time sports portal powered by Gemini Search Grounding. Access live scores, competition standings, and sports news from around the world.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
